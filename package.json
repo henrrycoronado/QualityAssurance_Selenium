@@ -1,0 +1,25 @@
+{
+  "name": "qualityassurance_selenium",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/henrrycoronado/QualityAssurance_Selenium.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/henrrycoronado/QualityAssurance_Selenium/issues"
+  },
+  "homepage": "https://github.com/henrrycoronado/QualityAssurance_Selenium#readme",
+  "dependencies": {
+    "chromedriver": "^140.0.0",
+    "selenium-webdriver": "^4.35.0"
+  }
+}
